@@ -12,12 +12,12 @@ const glory = [
   {
     icon: 'laurel' as const,
     title: '奧林匹亞',
-    when: '週一～週六 22:00～23:00',
+    when: '週日～週五 22:00～23:00',
     items: [
       '70 級以上、完成二轉、使用主職業才能參加。',
-      '每天最多 5 場，不分職業賽，報名滿 20 人開始配對。',
-      '每場勝者得特級 HP 藥水 ×10，敗者 ×1。',
-      '每週一 00:00 結算：各職業積分最高、當週打滿 10 場且至少贏 1 場的人成為英雄。',
+      '在主選單「奧林匹亞」視窗按「申請競賽」報名；每天最多 5 場，不分職業賽，報名滿 6 台電腦開始配對。',
+      '每場打完馬上給決戰憑證：勝者 20 張、敗者 10 張；可換上級安定的武器／防具強化卷軸S級等獎勵。',
+      '每週一 00:00 結算：各職業積分最高、當週打滿 10 場且至少贏 1 場的人成為英雄，可領英雄武器（攻擊力約等於 +20 王朝武器）。',
       '英雄只能從奧林匹亞取得，不販售。同一台電腦只能 1 個角色報名。',
     ],
   },
@@ -38,8 +38,11 @@ const glory = [
     when: '血盟 Lv.10・同盟最多 3 盟',
     items: [
       '血盟最高 10 級，同盟最多 3 個血盟。',
-      '最多同時對 30 個血盟宣戰；被宣戰方反擊殺 5 人後成為互相宣戰。',
+      '最多同時對 30 個血盟宣戰；宣戰後當場就互相宣戰，不用對方同意。',
       '互相宣戰中每擊殺 1 名敵對成員，血盟聲望 +1；被敵對血盟殺死只扣 1% 經驗。',
+      '先宣戰的，或已經殺過對方的血盟，開戰滿 48 小時才能撤回；撤回的一方扣 1,000 血盟聲望。',
+      '先宣戰的撤回後受罰 5 天，被宣戰但殺過人的受罰 2 天：不能對任何血盟宣戰，血盟強化停用。',
+      '7 天沒有人被殺會自動停戰，不扣聲望、不受罰；開戰和停戰都會全服公告。',
       '血盟解散與更換盟主在每週六 21:00 生效。',
     ],
   },
@@ -58,7 +61,7 @@ const duels = pvpEvents.map((ev) => ({
     crumb="每週戰場"
     title="每週戰場"
     lead="今晚，戰場在哪裡"
-    desc="週一到週六每晚都有 PvP 活動與奧林匹亞，週二開放 PvP 區域，週日奇岩攻城。所有時間皆為伺服器時間（台灣時間 UTC+8）。"
+    desc="每天晚上都有活動：TvT 與奧林匹亞在週日～週五，最後的英雄在週一～週六，週二開放 PvP 區域，週六世界首領，週日奇岩攻城。所有時間皆為伺服器時間（台灣時間 UTC+8）。"
   />
 
   <section class="section" aria-labelledby="e-cal">
@@ -70,7 +73,7 @@ const duels = pvpEvents.map((ev) => ({
 
   <section class="section section--alt" aria-labelledby="e-pvp">
     <div class="container">
-      <SectionHead title="PvP 活動" id="e-pvp" desc="週一到週六晚上各有一場，報名時會跳出確認視窗。" />
+      <SectionHead title="PvP 活動" id="e-pvp" desc="最後的英雄週一～週六、TvT 週日～週五，報名時會跳出確認視窗。" />
       <div class="duel">
         {
           duels.map((ev) => (
@@ -124,7 +127,7 @@ const duels = pvpEvents.map((ev) => ({
     </div>
   </section>
 
-  <!-- 週二 PvP 區域：深色夜景區塊，附一條 20:00～24:00 的時間軸 -->
+  <!-- 週二 PvP 區域：深色夜景區塊，附一條 21:15～24:00 的時間軸 -->
   <section class="section section--dark zone-band" aria-labelledby="e-zone">
     <svg class="edge edge--trees" viewBox="0 0 2400 96" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
       <use href="#g-trees"></use>
@@ -134,33 +137,33 @@ const duels = pvpEvents.map((ev) => ({
     <div class="container zone">
       <div class="zone__date tnum" aria-hidden="true">
         <span>每週二</span>
-        <b>20:00</b>
+        <b>21:15</b>
         <i></i>
         <b>24:00</b>
       </div>
       <div class="zone__text">
         <h2 class="zone__title" id="e-zone">週二 PvP 區域：殺人不會變紅名</h2>
         <p class="zone__desc">
-          每週二 20:00～24:00，<b>安塔瑞斯洞窟</b>與<b>傲慢之塔 4～11 樓</b>的活動區域變成 PvP 區，在裡面殺人不會變紅名。
+          每週二 21:15～24:00，<b>安塔瑞斯洞窟</b>與<b>傲慢之塔 4～11 樓</b>的活動區域變成 PvP 區，在裡面殺人不會變紅名。
         </p>
         <ul class="bullets zone__list">
-          <li>活動怪物每隻都會掉 1 個「防具材料禮盒－A 級」或「飾品材料禮盒－A 級」。</li>
-          <li>20:30 與 22:30 各出現 3～4 隻「血的騎士團長」，停留 30 分鐘，打倒掉「防具禮盒－A 級」或「飾品禮盒－A 級」。</li>
-          <li>區域內內掛會自動停止。</li>
+          <li>活動怪物有機會掉嗜血結晶（2%）、天神結晶（0.5%）、龍牙（0.3%），另有 0.03% 掉 1 件 S 級武器或防具。</li>
+          <li>21:45 與 23:00 各出現一批「血的騎士團長」，停留 30 分鐘；打倒必掉嗜血結晶 10、天神結晶 3、狩獵硬幣 3，另有 25% 掉 1 件 S 級武器或防具。</li>
+          <li>區域內可以用新內掛（.掛機），舊內掛會自動停止；掛機中一樣可能被其他玩家攻擊，被擊倒會損失經驗值。</li>
         </ul>
 
-        <!-- 時間軸：四小時，兩段金色是「血的騎士團長」出現的 30 分鐘 -->
+        <!-- 時間軸：21:15～24:00 共 165 分鐘，兩段金色是「血的騎士團長」出現的 30 分鐘 -->
         <div class="zone__line tnum" aria-hidden="true">
           <p class="zone__line-cap"><i></i>血的騎士團長出現（各 30 分鐘）</p>
           <div class="zone__track">
-            <span class="zone__spawn" style="left:12.5%"></span>
-            <span class="zone__spawn" style="left:62.5%"></span>
+            <span class="zone__spawn" style="left:18.18%"></span>
+            <span class="zone__spawn" style="left:63.64%"></span>
           </div>
           <ol class="zone__ticks">
-            <li style="left:0">20:00</li>
-            <li class="is-hit" style="left:12.5%">20:30</li>
-            <li style="left:50%">22:00</li>
-            <li class="is-hit" style="left:62.5%">22:30</li>
+            <li style="left:0">21:15</li>
+            <li class="is-hit" style="left:18.18%">21:45</li>
+            <li style="left:45.45%">22:30</li>
+            <li class="is-hit" style="left:63.64%">23:00</li>
             <li style="left:100%">24:00</li>
           </ol>
         </div>
@@ -251,6 +254,7 @@ const duels = pvpEvents.map((ev) => ({
           <thead>
             <tr>
               <th scope="col">副本</th>
+              <th scope="col">入口</th>
               <th scope="col">等級</th>
               <th scope="col">人數</th>
               <th scope="col">時限</th>
@@ -265,6 +269,7 @@ const duels = pvpEvents.map((ev) => ({
                     {x.name}
                     <span class="e-inst-sub">{x.sub}</span>
                   </th>
+                  <td class="e-full e-npc" data-label="入口">{x.npc}</td>
                   <td class="tnum e-nowrap" data-label="等級">{x.lv}</td>
                   <td class="e-nowrap" data-label="人數">{x.party}</td>
                   <td class="e-nowrap" data-label="時限">{x.time}</td>
@@ -525,7 +530,7 @@ const duels = pvpEvents.map((ev) => ({
     position: absolute;
     top: -4px;
     bottom: -4px;
-    width: 12.5%;
+    width: 18.18%;
     background: linear-gradient(180deg, var(--gold-300), var(--gold-500));
     border: 1px solid #fff3c4;
     box-shadow: 0 0 16px rgb(236 202 106 / 0.75);
@@ -653,6 +658,9 @@ const duels = pvpEvents.map((ev) => ({
       min-width: 9.5em;
     }
     .e-table .e-span2 {
+      min-width: 11.5em;
+    }
+    .e-table .e-npc {
       min-width: 11.5em;
     }
   }

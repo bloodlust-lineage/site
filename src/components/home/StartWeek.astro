@@ -9,9 +9,9 @@ import SectionHead from '../SectionHead.astro';
 import Icon from '../Icon.astro';
 
 /** 首頁只列玩家會參加的活動（不含維護、重置） */
-const show = ['pvp-zone', 'siege', 'last-hero', 'zaken', 'tvt', 'olympiad', 'antharas'];
+const show = ['pvp-zone', 'siege', 'last-hero', 'zaken', 'tvt', 'olympiad', 'world-boss', 'antharas'];
 const dayText = (days: number[]) =>
-  days.length === 7 ? '每天' : days.length === 6 && !days.includes(7) ? '週一～六' : days.map((d) => weekdays[d - 1]).join('、');
+  days.length === 7 ? '每天' : days.length === 6 && !days.includes(7) ? '週一～六' : days.length === 6 && !days.includes(6) ? '週日～五' : days.map((d) => weekdays[d - 1]).join('、');
 const rows = schedule
   .filter((e) => show.includes(e.id))
   .sort((a, b) => a.start.localeCompare(b.start) || a.days[0] - b.days[0])
@@ -47,7 +47,7 @@ const rows = schedule
     </div>
 
     <div class="sw__col">
-      <SectionHead title="本週戰場" id="hw-title" desc="週一到週六每晚都有活動，週日奇岩攻城。時間皆為伺服器時間（台灣時間）。" />
+      <SectionHead title="本週戰場" id="hw-title" desc="每天晚上都有活動，週六世界首領、週日奇岩攻城。時間皆為伺服器時間（台灣時間）。" />
       <div class="wkm" data-week-mini>
         <div class="wkm__next" aria-live="polite">
           <div class="wkm__next-text">
