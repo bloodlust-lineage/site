@@ -98,10 +98,10 @@ export const schedule: ScheduleEvent[] = [
     id: 'tvt',
     title: 'TvT 團體對抗賽',
     short: 'TvT',
-    days: [1, 2, 3, 4, 5, 7],
+    days: [3, 5],
     start: '21:30',
     kind: 'pvp',
-    desc: '40～99 級、至少 6 人開打，隨機分紅藍兩隊比擊殺數。勝隊 20 萬金幣＋10 Lcoin，敗隊 5 萬金幣＋3 Lcoin。',
+    desc: '40～99 級、至少 6 人開打，隨機分紅藍兩隊比擊殺數。勝隊 20 萬金幣＋150 Lcoin，敗隊 5 萬金幣＋80 Lcoin。',
   },
   {
     id: 'olympiad',

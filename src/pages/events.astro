@@ -5,7 +5,8 @@ import SectionHead from '../components/SectionHead.astro';
 import WeekCalendar from '../components/WeekCalendar.astro';
 import Icon from '../components/Icon.astro';
 import CtaBand from '../components/CtaBand.astro';
-import { pvpEvents, pvpCommon, instances, attendance } from '../data/events';
+import { url } from '../lib/url';
+import { pvpEvents, pvpCommon, instances, attendance, olympiad } from '../data/events';
 import { epicBosses } from '../data/bosses';
 
 const glory = [
@@ -61,7 +62,7 @@ const duels = pvpEvents.map((ev) => ({
     crumb="每週戰場"
     title="每週戰場"
     lead="今晚，戰場在哪裡"
-    desc="每天晚上都有活動：TvT 與奧林匹亞在週日～週五，最後的英雄在週一～週六，週二開放 PvP 區域，週六世界首領，週日奇岩攻城。所有時間皆為伺服器時間（台灣時間 UTC+8）。"
+    desc="每天晚上都有活動：奧林匹亞在週日～週五，最後的英雄在週一～週六，TvT 在週三、週五，週二開放 PvP 區域，週六世界首領，週日奇岩攻城。所有時間皆為伺服器時間（台灣時間 UTC+8）。"
   />
 
   <section class="section" aria-labelledby="e-cal">
@@ -73,7 +74,7 @@ const duels = pvpEvents.map((ev) => ({
 
   <section class="section section--alt" aria-labelledby="e-pvp">
     <div class="container">
-      <SectionHead title="PvP 活動" id="e-pvp" desc="最後的英雄週一～週六、TvT 週日～週五，報名時會跳出確認視窗。" />
+      <SectionHead title="PvP 活動" id="e-pvp" desc="最後的英雄週一～週六、TvT 週三、週五，報名時會跳出確認視窗。" />
       <div class="duel">
         {
           duels.map((ev) => (
@@ -198,6 +199,37 @@ const duels = pvpEvents.map((ev) => ({
           ))
         }
       </div>
+
+      <h3 class="e-sub" id="olympiad">奧林匹亞與英雄<span>一對一競技，每場輸贏都有獎勵，每週產生新英雄</span></h3>
+      <div class="glory">
+        {
+          olympiad.steps.map((s) => (
+            <article class="glory__item card">
+              <h4 class="glory__t">{s.title}</h4>
+              <ul class="bullets glory__list">
+                {s.items.map((t) => <li>{t}</li>)}
+              </ul>
+            </article>
+          ))
+        }
+      </div>
+      <div class="oly">
+        <div class="table-wrap">
+          <table class="table">
+            <caption class="sr-only">決戰憑證怎麼拿</caption>
+            <thead><tr><th scope="col">決戰憑證怎麼拿</th><th scope="col">數量</th></tr></thead>
+            <tbody>{olympiad.tokens.map(([k, v]) => <tr><th scope="row">{k}</th><td>{v}</td></tr>)}</tbody>
+          </table>
+        </div>
+        <div class="table-wrap">
+          <table class="table">
+            <caption class="sr-only">決戰憑證兌換</caption>
+            <thead><tr><th scope="col">可以換（不用金幣）</th><th scope="col">決戰憑證</th></tr></thead>
+            <tbody>{olympiad.shop.map(([k, v]) => <tr><th scope="row">{k}</th><td class="tnum e-nowrap">{v}</td></tr>)}</tbody>
+          </table>
+        </div>
+      </div>
+      <p class="oly__more">結算獎勵找奧林匹亞管理者領，下次週一結算前沒領就作廢。<a class="link" href={url('/handbook/#srv-pvp-oly')}>完整兌換表與英雄武器能力<Icon name="arrow" /></a></p>
     </div>
   </section>
 
@@ -601,6 +633,24 @@ const duels = pvpEvents.map((ev) => ({
     font-size: 0.92rem;
     line-height: 1.75;
     color: var(--ink-2);
+  }
+
+  .oly {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 14px;
+    align-items: start;
+  }
+  .oly__more {
+    margin-top: 14px;
+    font-size: 0.92rem;
+    color: var(--ink-2);
+  }
+  @media (max-width: 960px) {
+    .oly {
+      grid-template-columns: minmax(0, 1fr);
+    }
   }
 
   /* ---------- 首領與副本 ---------- */
