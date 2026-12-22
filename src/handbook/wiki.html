@@ -311,6 +311,8 @@ table.t { border-collapse: collapse; width: 100%; font-size: .9rem; }
 <tr><td>匕首增益（本服調整）</td><td>死亡背擊、殺機、殺意三招：從正面攻擊也視為從背後攻擊（背刺正面也能成功、物攻與致命率照背後計算），正面不再被削弱，改成和背後相同的加成。三招同時只會有一招生效，自動施放只開一招就好</td></tr>
 <tr><td>弓手範圍技（本服調整）</td><td>爆射箭威力約提高 2.3 倍（最高等級 1,326 → 3,000）；火焰之鷹、箭雨、鬼刺冷卻 30 秒 → 10 秒、施法 3～4 秒 → 2 秒；幽冥箭靈系也能學爆射箭；90 級起四種弓手自動學會「多重箭矢」「箭雨風暴」（見「90 級覺醒技能」）</td></tr>
 <tr><td>決鬥者、卡巴塔里宗師範圍技（本服調整）</td><td>範圍技威力約提高 4.3～4.7 倍，各等級等比例放大：波動風暴、波動爆破最高 495／469 → 2,200（集滿鬥氣再 +30%）；爆裂之力、力量風暴最高 548／578 → 2,500。鬥士、暴君等二轉職業學到的較低等級也一起提高</td></tr>
+<tr><td>坦克等職業普攻多打幾隻（本服調整，2026-12-24 起）</td><td>四種坦克（聖凰騎士、煉獄騎士、伊娃神殿騎士、席琳冥殿騎士）、伊娃吟遊詩人、追魂使學會「橫掃精通」：<strong>76 級</strong>起普通攻擊怪物時多打附近 1 隻、<strong>80 級</strong>起多打 2 隻；末日使者 76 級起多打 1 隻。自動學會。要拿劍、鈍器、細劍或古代劍，雙刀、長槍、弓沒有效果；只有攻擊怪物時有效</td></tr>
+<tr><td>召喚獸打怪加強（本服調整，2026-12-24 起）</td><td>秘儀召主、元素支配者、闇影支配者的「能力共享」多了 3 級（<strong>90 級 Lv6、95 級 Lv7、99 級 Lv8</strong>，學過 Lv5 的自動學會），把主人的打怪傷害加成也轉移給召喚獸：物理傷害 0.5／2／5.5 倍、魔法傷害 0.1／0.4／1 倍。另外拿 S 級以上魔法武器強化 +20／+30，召喚師的打怪物理傷害增加 60%／130%，也會一起轉移。打玩家的傷害不變</td></tr>
 <tr><td>輔助職業強化（本服調整）</td><td>天之箭威力約 ×1.35（最高 111 → 150；白老、黑老、主教、先知、昭聖者都學得到）；君主的約束、黑暗、沉默封印成功率 40% → 55%，火焰、劇毒封印 35% → 50%；竊取精髓威力約 ×1.3（最高 134 → 174，末日戰狂也學得到）；精通重裝甲開放 Lv62～66（90／92／94／96／98 級學，物防最高 202 → 225），四種騎士與伊娃吟遊詩人、幽冥舞者都學得到</td></tr>
 <tr><td>弱化技能成功率（本服調整）</td><td>弱化、控制類技能的成功率會看技能等級和目標等級的差距（目標每高 1 級，成功率少 20～30%，最低 10%）。官方技能等級最高約 84 級，本服等級開到 99 級，所以<strong>對一般怪物、玩家與召喚獸施放時，角色每比 85 級高 1 級，技能就多算 1 級</strong>（99 級用 84 級的技能，當成 98 級計算）。對首領施放時照原本計算</td></tr>
 <tr><td>連續控制遞減（本服調整）</td><td>玩家被暈、睡、麻痺、定身、沉默、恐懼、石化、擊倒、卸除武器這類控制技能打中後，15 秒內再被控制的成功率會遞減：第 2 次 ×0.6、第 3 次 ×0.3、第 4 次起打不上去，15 秒後重新計算。不分物理、魔法，誰放的都算同一組；召喚獸、寵物不適用</td></tr>
@@ -329,16 +331,16 @@ table.t { border-collapse: collapse; width: 100%; font-size: .9rem; }
 <thead><tr><th>職業</th><th>被動</th><th>主動</th></tr></thead>
 <tbody>
 <tr><td colspan="3"><strong>騎士</strong></td></tr>
-<tr><td>聖凰騎士</td><td><strong>極致不滅守護</strong>（3 級）：物理/魔法防禦力增加11%／13%／15%，盾牌防禦力增加5%／7%／10%，盾牌防禦成功率增加5%／6%／8%，受到的治療量增加5%／5%／10%</td><td><strong>聖凰騎士誓言</strong>（3 級）：1分鐘內盾牌防禦力增加45%／50%／55%，魔法防禦力增加50%，攻擊速度增加8%／10%／12%，物理技能致命攻擊率/傷害增加12%／13%／14%，受到弱化效果的成功率減少30%</td></tr>
-<tr><td>煉獄騎士</td><td><strong>極致復仇之蜇</strong>（3 級）：物理攻擊力增加6%／8%／10%，將受到的近距離傷害反彈3%／5%／7%，受到弱化效果的成功率減少5%／10%／15%</td><td><strong>復仇者誓言</strong>（3 級）：1分鐘內盾牌防禦力增加45%／50%／55%，魔法防禦力增加50%，攻擊速度增加8%／10%／12%，物理技能致命攻擊率/傷害增加12%／13%／14%，移動速度增加35，將受到的近距離傷害反彈12%</td></tr>
-<tr><td>伊娃神殿騎士</td><td><strong>極致奧塞羅茲震波</strong>（3 級）：物理/魔法防禦力增加9%／11%／13%，盾牌防禦力增加5%／9%／12%，火/水/風/地屬性抗性增加30／40／50，技能再使用時間減少2%／2%／3%</td><td><strong>守護者誓言</strong>（3 級）：1分鐘內盾牌防禦力增加42%／45%／47%，魔法防禦力增加60%，攻擊速度增加8%／10%／12%，物理技能致命攻擊率/傷害增加12%／13%／14%，火/水/風/地屬性抗性增加40，魔法技能傷害反彈7%</td></tr>
-<tr><td>席琳冥殿騎士</td><td><strong>極致精通盾技</strong>（3 級）：盾牌防禦成功率增加5%／7%／10%，物理攻擊力增加2%／3%／4%，物理技能致命攻擊傷害增加3%／4%／5%</td><td><strong>聖殿誓言</strong>（3 級）：1分鐘內盾牌防禦力增加42%／45%／47%，魔法防禦力增加60%，攻擊速度增加8%／10%／12%，物理技能致命攻擊率/傷害增加12%／13%／14%，物理技能威力增加7%</td></tr>
+<tr><td>聖凰騎士</td><td><strong>極致不滅守護</strong>（3 級）：物理/魔法防禦力增加11%／13%／15%，盾牌防禦力增加5%／7%／10%，盾牌防禦成功率增加5%／6%／8%，受到的治療量增加5%／5%／10%<br><strong>橫掃精通</strong>（2 級，2026-12-24 起，<strong>76／80 級學</strong>）：普通攻擊怪物時多打附近 1／2 隻</td><td><strong>聖凰騎士誓言</strong>（3 級）：1分鐘內盾牌防禦力增加45%／50%／55%，魔法防禦力增加50%，攻擊速度增加8%／10%／12%，物理技能致命攻擊率/傷害增加12%／13%／14%，受到弱化效果的成功率減少30%</td></tr>
+<tr><td>煉獄騎士</td><td><strong>極致復仇之蜇</strong>（3 級）：物理攻擊力增加6%／8%／10%，將受到的近距離傷害反彈3%／5%／7%，受到弱化效果的成功率減少5%／10%／15%<br><strong>橫掃精通</strong>（2 級，2026-12-24 起，<strong>76／80 級學</strong>）：普通攻擊怪物時多打附近 1／2 隻</td><td><strong>復仇者誓言</strong>（3 級）：1分鐘內盾牌防禦力增加45%／50%／55%，魔法防禦力增加50%，攻擊速度增加8%／10%／12%，物理技能致命攻擊率/傷害增加12%／13%／14%，移動速度增加35，將受到的近距離傷害反彈12%</td></tr>
+<tr><td>伊娃神殿騎士</td><td><strong>極致奧塞羅茲震波</strong>（3 級）：物理/魔法防禦力增加9%／11%／13%，盾牌防禦力增加5%／9%／12%，火/水/風/地屬性抗性增加30／40／50，技能再使用時間減少2%／2%／3%<br><strong>橫掃精通</strong>（2 級，2026-12-24 起，<strong>76／80 級學</strong>）：普通攻擊怪物時多打附近 1／2 隻</td><td><strong>守護者誓言</strong>（3 級）：1分鐘內盾牌防禦力增加42%／45%／47%，魔法防禦力增加60%，攻擊速度增加8%／10%／12%，物理技能致命攻擊率/傷害增加12%／13%／14%，火/水/風/地屬性抗性增加40，魔法技能傷害反彈7%</td></tr>
+<tr><td>席琳冥殿騎士</td><td><strong>極致精通盾技</strong>（3 級）：盾牌防禦成功率增加5%／7%／10%，物理攻擊力增加2%／3%／4%，物理技能致命攻擊傷害增加3%／4%／5%<br><strong>橫掃精通</strong>（2 級，2026-12-24 起，<strong>76／80 級學</strong>）：普通攻擊怪物時多打附近 1／2 隻</td><td><strong>聖殿誓言</strong>（3 級）：1分鐘內盾牌防禦力增加42%／45%／47%，魔法防禦力增加60%，攻擊速度增加8%／10%／12%，物理技能致命攻擊率/傷害增加12%／13%／14%，物理技能威力增加7%</td></tr>
 <tr><td colspan="3"><strong>戰士</strong></td></tr>
 <tr><td>決鬥者</td><td><strong>極致雙刀精通</strong>（3 級）：裝備雙刀/雙鈍器時，物理攻擊力增加2%／3%／4%，再增加85／100／115</td><td><strong>潛能之力</strong>（3 級）：1分鐘內，裝備雙刀/雙鈍器時物理攻擊力增加15%／17%／20%，物理技能威力增加10%。消耗5個精靈礦石</td></tr>
 <tr><td>猛將</td><td><strong>極致精通長戟</strong>（3 級）：裝備長矛時，物理攻擊力增加2%／3%／4%，再增加70／80／95</td><td><strong>迅翼之矛</strong>（3 級）：1分鐘內，裝備長矛時物理攻擊力增加15%／17%／20%。消耗5個精靈礦石</td></tr>
 <tr><td>泰坦</td><td><strong>極致精通雙手武器</strong>（3 級）：裝備雙手劍/雙手鈍器時，物理攻擊力增加2%／3%／4%，再增加85／100／115</td><td><strong>暴怒旋風</strong>（3 級）：1分鐘內，裝備雙手劍/雙手鈍器時物理攻擊力增加15%／17%／20%。消耗5個精靈礦石</td></tr>
 <tr><td>卡巴塔里宗師</td><td><strong>極致精通拳技</strong>（3 級）：裝備拳套時，物理攻擊力增加2%／3%／4%，再增加85／100／115</td><td><strong>暴怒之拳</strong>（3 級）：1分鐘內，裝備拳套時物理攻擊力增加15%／17%／20%，普通攻擊的致命攻擊傷害增加5%，物理技能威力增加5%。消耗5個精靈礦石</td></tr>
-<tr><td>末日使者</td><td><strong>血腥之魂</strong>（3 級）：PvP 時物理傷害增加5%／6%／7%</td><td><strong>狂戰士之魂</strong>（3 級）：30分鐘內物理攻擊力增加5%／6%／7%，普通攻擊與物理技能的致命攻擊傷害增加5%／6%／7%，物理技能MP消耗量增加10%。消耗5個精靈礦石</td></tr>
+<tr><td>末日使者</td><td><strong>血腥之魂</strong>（3 級）：PvP 時物理傷害增加5%／6%／7%<br><strong>橫掃精通</strong>（1 級，2026-12-24 起，<strong>76 級學</strong>）：普通攻擊怪物時多打附近 1 隻</td><td><strong>狂戰士之魂</strong>（3 級）：30分鐘內物理攻擊力增加5%／6%／7%，普通攻擊與物理技能的致命攻擊傷害增加5%／6%／7%，物理技能MP消耗量增加10%。消耗5個精靈礦石</td></tr>
 <tr><td>巨匠</td><td><strong>極致精通鈍兵器</strong>（3 級）：普通攻擊與物理技能的致命攻擊率增加10%／15%／20%。裝備單手鈍器時，物理攻擊力增加5%／7%／10%，致命攻擊傷害增加5%／7%／10%</td><td><strong>能量之槌擊</strong>（3 級）：以3500／3700／3900的威力攻擊目標，並使其暈眩5秒，無視目標30%的物理防禦力。需要裝備鈍器</td></tr>
 <tr><td>財富獵人</td><td><strong>極致幸運指</strong>（3 級）：對怪物的傷害增加10%／12%／15%，物理技能致命攻擊率增加5%／6%／7%，受到的物理/魔法致命攻擊率減少5%／7%／8%</td><td><strong>闇影疾走</strong>（3 級）：2分鐘內移動速度增加33，迴避率增加4，HP恢復量增加5</td></tr>
 <tr><td colspan="3"><strong>盜賊</strong></td></tr>
@@ -355,17 +357,17 @@ table.t { border-collapse: collapse; width: 100%; font-size: .9rem; }
 <tr><td>魂狩術士</td><td><strong>極致降靈祕術</strong>（3 級）：魔法攻擊力增加10%／12%／15%，物理防禦力增加65</td><td><strong>地層毀滅</strong>（3 級）：對目標與周圍的敵人造成威力140／150／160的地屬性魔法傷害，並使其10秒內魔法防禦力減少10%、火/水/風/地屬性抗性減少12。冷卻 3 秒（2026-12-24 起，原本 10 秒）</td></tr>
 <tr><td>伊娃祕術詩人</td><td><strong>極致聖靈魔力</strong>（3 級）：魔法攻擊力增加10%／12%／15%，魔法技能再使用時間減少10%</td><td><strong>冰刃毀滅</strong>（3 級）：對目標與周圍的敵人造成威力140／150／160的水屬性魔法傷害，並使其10秒內魔法防禦力減少10%、攻擊速度/移動速度減少20%</td></tr>
 <tr><td>暴風狂嘯者</td><td><strong>極致吟誦之眼</strong>（3 級）：魔法攻擊力增加10%／12%／15%，魔法致命攻擊傷害增加10%</td><td><strong>升流毀滅</strong>（3 級）：對目標與周圍的敵人造成威力140／150／160的風屬性魔法傷害，並使其10秒內魔法防禦力減少10%</td></tr>
-<tr><td>追魂使</td><td><strong>極致深淵烙印</strong>（3 級）：PvP 傷害增加5%，魔法攻擊力增加10%／12%／15%</td><td><strong>虛空毀滅</strong>（3 級）：對目標造成威力210／220／230的暗屬性魔法傷害，並使其10秒內魔法防禦力減少10%、受到的魔法致命攻擊率增加3%</td></tr>
+<tr><td>追魂使</td><td><strong>極致深淵烙印</strong>（3 級）：PvP 傷害增加5%，魔法攻擊力增加10%／12%／15%<br><strong>橫掃精通</strong>（2 級，2026-12-24 起，<strong>76／80 級學</strong>）：普通攻擊怪物時多打附近 1／2 隻</td><td><strong>虛空毀滅</strong>（3 級）：對目標造成威力210／220／230的暗屬性魔法傷害，並使其10秒內魔法防禦力減少10%、受到的魔法致命攻擊率增加3%</td></tr>
 <tr><td colspan="3"><strong>召喚師</strong></td></tr>
-<tr><td>祕儀召主</td><td><strong>極致精通魔法</strong>（3 級）：魔法防禦力增加60／70／80，魔法技能再使用時間減少5%／7%／10%，魔法技能MP消耗量減少10%</td><td><strong>填粹使魔</strong>（3 級）：45秒內召喚獸的物理/魔法防禦力增加10%／12%／13%，最大HP增加5%</td></tr>
-<tr><td>元素支配者</td><td><strong>極致精通魔法</strong>（3 級）：魔法防禦力增加60／70／80，魔法技能再使用時間減少5%／7%／10%，魔法技能MP消耗量減少10%</td><td><strong>使魔睿慧</strong>（3 級）：45秒內召喚獸的致命攻擊率增加10%／15%／20%，致命攻擊傷害增加5%／7%／10%</td></tr>
-<tr><td>闇影支配者</td><td><strong>極致精通魔法</strong>（3 級）：魔法防禦力增加60／70／80，魔法技能再使用時間減少5%／7%／10%，魔法技能MP消耗量減少10%</td><td><strong>使魔力量強化</strong>（3 級）：45秒內召喚獸的物理/魔法攻擊力增加5%／7%／10%</td></tr>
+<tr><td>祕儀召主</td><td><strong>極致精通魔法</strong>（3 級）：魔法防禦力增加60／70／80，魔法技能再使用時間減少5%／7%／10%，魔法技能MP消耗量減少10%</td><td><strong>填粹使魔</strong>（3 級）：45秒內召喚獸的物理/魔法防禦力增加10%／12%／13%，最大HP增加5%<br><strong>能力共享 Lv6～8</strong>（2026-12-24 起）：把主人的打怪傷害加成轉移給召喚獸</td></tr>
+<tr><td>元素支配者</td><td><strong>極致精通魔法</strong>（3 級）：魔法防禦力增加60／70／80，魔法技能再使用時間減少5%／7%／10%，魔法技能MP消耗量減少10%</td><td><strong>使魔睿慧</strong>（3 級）：45秒內召喚獸的致命攻擊率增加10%／15%／20%，致命攻擊傷害增加5%／7%／10%<br><strong>能力共享 Lv6～8</strong>（2026-12-24 起）：把主人的打怪傷害加成轉移給召喚獸</td></tr>
+<tr><td>闇影支配者</td><td><strong>極致精通魔法</strong>（3 級）：魔法防禦力增加60／70／80，魔法技能再使用時間減少5%／7%／10%，魔法技能MP消耗量減少10%</td><td><strong>使魔力量強化</strong>（3 級）：45秒內召喚獸的物理/魔法攻擊力增加5%／7%／10%<br><strong>能力共享 Lv6～8</strong>（2026-12-24 起）：把主人的打怪傷害加成轉移給召喚獸</td></tr>
 <tr><td colspan="3"><strong>輔助</strong></td></tr>
 <tr><td>樞機主教</td><td><strong>緊急治癒</strong>（3 級）：施法速度增加10%／15%／20%，魔法致命攻擊率增加3／5／6</td><td><strong>神聖祈禱</strong>（3 級）：30分鐘內隊員受到的HP治療量增加5%／7%／10%。無法和廣域魔力回復同時存在<br><strong>闇之暴雨</strong>（3 級，三種補師共用，<strong>76／85／90 級學</strong>）：以自己為中心半徑 300，對最多 10 個敵人造成威力 90／100／110 的魔法傷害，並降低被擊中敵人對自己的仇恨（怪物比較不會轉向補師）。施法 3.8 秒、冷卻 6.7 秒、MP 90／100／110</td></tr>
 <tr><td>伊娃聖者</td><td><strong>極致快速恢復</strong>（3 級）：魔法技能再使用時間減少5%／6%／7%</td><td><strong>廣域魔力回復</strong>（3 級）：30分鐘內隊員的MP恢復量增加10%／15%／20%。無法和神聖祈禱同時存在<br><strong>闇之暴雨</strong>（3 級，三種補師共用，<strong>76／85／90 級學</strong>）：以自己為中心半徑 300，對最多 10 個敵人造成威力 90／100／110 的魔法傷害，並降低被擊中敵人對自己的仇恨（怪物比較不會轉向補師）。施法 3.8 秒、冷卻 6.7 秒、MP 90／100／110</td></tr>
 <tr><td>席琳聖者</td><td><strong>大賢者極致戰鬥</strong>（3 級）：魔法攻擊力增加10%／12%／15%，魔法技能MP消耗量減少10%</td><td><strong>廣域魔力回復</strong>（3 級）：30分鐘內隊員的MP恢復量增加10%／15%／20%。無法和神聖祈禱同時存在<br><strong>闇之暴雨</strong>（3 級，三種補師共用，<strong>76／85／90 級學</strong>）：以自己為中心半徑 300，對最多 10 個敵人造成威力 90／100／110 的魔法傷害，並降低被擊中敵人對自己的仇恨（怪物比較不會轉向補師）。施法 3.8 秒、冷卻 6.7 秒、MP 90／100／110</td></tr>
 <tr><td>昭聖者</td><td><strong>極致起始優勢</strong>（3 級）：最大HP/MP/CP增加5%／6%／7%，物理攻擊力增加2%／4%／6%，技能再使用時間減少5%</td><td><strong>鬥爭狂想曲</strong>（1 級）：30秒內所有隊員的物理/魔法攻擊力、攻擊速度/施法速度增加20%<br><strong>闇之暴雨</strong>（3 級，2026-12-24 起，和三種補師同一招，<strong>76／85／90 級學</strong>）：以自己為中心半徑 300，對最多 10 個敵人造成威力 90／100／110 的魔法傷害，並降低被擊中敵人對自己的仇恨。施法 3.8 秒、冷卻 6.7 秒、MP 90／100／110</td></tr>
-<tr><td>伊娃吟遊詩人</td><td><strong>極致旋律聖靈</strong>（3 級）：物理攻擊力增加1%／2%／3%，物理技能威力增加4%／8%／12%，物理技能致命攻擊率增加3%、致命攻擊傷害增加5%／10%／15%，火/水/風/地屬性抗性增加50／60／80</td><td><strong>盾之歌</strong>（3 級）：30分鐘內物理技能威力增加5%／7%／10%，物理/魔法防禦力增加5%／7%／10%，火/水/風/地屬性抗性增加10／30／50，移動速度增加10</td></tr>
+<tr><td>伊娃吟遊詩人</td><td><strong>極致旋律聖靈</strong>（3 級）：物理攻擊力增加1%／2%／3%，物理技能威力增加4%／8%／12%，物理技能致命攻擊率增加3%、致命攻擊傷害增加5%／10%／15%，火/水/風/地屬性抗性增加50／60／80<br><strong>橫掃精通</strong>（2 級，2026-12-24 起，<strong>76／80 級學</strong>）：普通攻擊怪物時多打附近 1／2 隻</td><td><strong>盾之歌</strong>（3 級）：30分鐘內物理技能威力增加5%／7%／10%，物理/魔法防禦力增加5%／7%／10%，火/水/風/地屬性抗性增加10／30／50，移動速度增加10</td></tr>
 <tr><td>幽冥舞者</td><td><strong>極致幽冥劍舞</strong>（3 級）：物理攻擊力增加3%／5%／8%，物理技能威力增加4%／5%／6%，物理技能致命攻擊傷害增加2%／4%／6%</td><td><strong>劍之舞</strong>（3 級）：30分鐘內物理攻擊力增加5%／10%／15%，移動速度增加10</td></tr>
 <tr><td>君主</td><td><strong>極致巴爾勒之先鋒</strong>（3 級）：最大HP/MP/CP增加10%／12%／15%，物理攻擊力增加2%／4%／6%，PvP 傷害增加5%，受到的 PvP 傷害減少5%</td><td><strong>強奪封印</strong>（1 級）：使周圍的敵人10秒內HP/MP/CP恢復量減少30%，受到的治療量減少50%<br><strong>闇之暴雨</strong>（3 級，2026-12-24 起，和三種補師同一招，<strong>76／85／90 級學</strong>）：以自己為中心半徑 300，對最多 10 個敵人造成威力 90／100／110 的魔法傷害，並降低被擊中敵人對自己的仇恨。施法 3.8 秒、冷卻 6.7 秒、MP 90／100／110</td></tr>
 <tr><td>末日戰狂</td><td><strong>極致精神凝聚</strong>（3 級）：物理技能致命攻擊率增加2%／4%／6%、致命攻擊傷害增加4%／7%／11%，MP恢復量增加2.5</td><td><strong>血腥鎮魂曲</strong>（1 級）：15秒內所有隊員的普通攻擊有機率吸收傷害的20%轉為HP，物理/魔法攻擊力增加30<br><strong>闇之暴雨</strong>（3 級，2026-12-24 起，和三種補師同一招，<strong>76／85／90 級學</strong>）：以自己為中心半徑 300，對最多 10 個敵人造成威力 90／100／110 的魔法傷害，並降低被擊中敵人對自己的仇恨。施法 3.8 秒、冷卻 6.7 秒、MP 90／100／110</td></tr>
@@ -567,7 +569,7 @@ table.t { border-collapse: collapse; width: 100%; font-size: .9rem; }
 </tbody>
 </table>
 <p><strong>要組隊的高階獵場（2026-12-10 起）</strong>：司塔卡拓巢穴、沉默修道院、聖靈的顯現的怪物血量、經驗、金幣、L 幣都是原本的 3 倍／6 倍／10 倍，而且每 15 秒會放一次範圍攻擊（半徑 300，固定傷害 1,000／1,800／2,500）。被範圍攻擊打到會中「吸血壓制」20 秒：司塔卡拓巢穴吸血減半；沉默修道院、聖靈的顯現吸血剩四分之一。12-12 起不再燒魔、吸魔不受影響，補師專心補血就好；這三區的藍色、紅色菁英怪血量與獎勵也回到改版前（不會再乘上區域的倍數）。建議帶補師組隊。龍之精髓、次元之魂只在這三區掉（每隻 0.15%／0.3%／0.5%）。悲鳴的沼澤不變，適合剛到 91 級的人單人練功。</p>
-<p><strong>史詩首領、世界首領打不到吸血（2026-12-10 起）</strong>：打巨蟻女王、核心、奧爾芬、札肯、巴溫、安塔瑞斯與每週世界首領時，吸血無效、吸魔減半（2026-12-11 起，原本吸魔也無效），狀態列會出現「吸血封鎖」，離開首領 10 秒後恢復。打首領要帶補師與藥水。</p>
+<p><strong>史詩首領、世界首領打不到吸血（2026-12-10 起）</strong>：打巨蟻女王、核心、奧爾芬、札肯、巴溫、安塔瑞斯與每週世界首領時，吸血無效、吸魔減半（2026-12-11 起，原本吸魔也無效），狀態列會出現「吸血封鎖」，離開首領 10 秒後恢復。打這些首領時，首領每打中一下，除了原本的傷害，還會<strong>再扣你最大 HP 的 5%</strong>，防禦再高也擋不掉（2026-12-24 起；普攻和攻擊技能都算，沒打中不算）。<strong>巨蟻女王、核心、奧爾芬、札肯、巴溫的血量加倍</strong>，巨蟻女王和核心的魔法防禦也提高（2026-12-24 起）；伺服器重啟時還活著的巨蟻女王、核心、奧爾芬、札肯，重啟後會補滿血重新開始。87～92 級有 12 隻狩獵首領也會這樣扣血並限制吸血（見「狂暴、極限屏障與死亡騎士」）。打首領要帶補師與藥水。</p>
 
 <h3 id="srv-bbs-buff">輔助魔法</h3>
 <ul>
@@ -2055,7 +2057,7 @@ PvP 活動進行中不能啟動內掛。</div>
 </details>
 <p><strong>騎士</strong></p>
 <details>
-<summary>聖凰騎士<span class="small muted">（人類戰士→騎士→聖騎士→聖凰騎士｜51 個技能，要書 12 個）</span></summary>
+<summary>聖凰騎士<span class="small muted">（人類戰士→騎士→聖騎士→聖凰騎士｜52 個技能，要書 12 個）</span></summary>
 <table class="t">
 <thead><tr><th>技能</th><th>轉職</th><th>等級</th></tr></thead>
 <tbody>
@@ -2101,6 +2103,7 @@ PvP 活動進行中不能啟動內掛。</div>
 <tr><td><strong>盾牌突擊</strong><br><span class="small muted">用盾牌加以衝擊。在物理攻擊力額外加以威力2608來攻擊前方的敵群。目標在5秒內陷入衝擊狀態。裝備盾牌時可使用。可Overhit。</span></td><td>3 轉</td><td>76 級學<br><span class="small muted">最高 Lv9（84 級）</span></td></tr>
 <tr><td><strong>鎖鍊直擊</strong><br><span class="small muted">將選擇的敵人捕獲至自己的位置並使其攻擊自己。</span></td><td>3 轉</td><td>76 級學<br><span class="small muted">最高 Lv3（84 級）</span></td></tr>
 <tr><td><strong>危機降伏</strong> <span class="tag">書</span><br><span class="small muted">減少受到要害刺擊攻擊的機率40%，並減少受到物理致命攻擊的機率50%。</span><br><span class="small">要用：<a href="#item-91485">祕傳書-危機降伏</a></span></td><td>3 轉</td><td>76 級學<br><span class="small muted">最高 Lv5（84 級）</span></td></tr>
+<tr><td><strong>橫掃精通</strong><br><span class="small muted">普通攻擊怪物時，同時攻擊附近最多2隻怪物。只有攻擊怪物時有效，要裝備劍、鈍器、細劍或古代劍。</span></td><td>3 轉</td><td>76 級學<br><span class="small muted">最高 Lv2（80 級）</span></td></tr>
 <tr><td><strong>復仇</strong> <span class="tag">書</span><br><span class="small muted">激起周圍敵群威力8784的攻擊慾望，並轉換目標。在30秒內增加自己的物理防禦力5400、魔法防禦力4050、對魔法消除攻擊的抗性50%，並減少移動速度40%。裝備盾牌時可使用。</span><br><span class="small">要用：<a href="#item-90046">祕傳書-復仇</a></span></td><td>3 轉</td><td>77 級學</td></tr>
 <tr><td><strong>禦魔術</strong><br><span class="small muted">在20分鐘內增加對魔法攻擊的抗性50%。</span></td><td>3 轉</td><td>77 級學</td></tr>
 <tr><td><strong>生命的觸動</strong> <span class="tag">書</span><br><span class="small muted">犧牲自己的HP來賦予神聖的祝福。恢復HP30%，而且在2分鐘內提升對輔助魔法消除攻擊的抗性40%、對詛咒魔法攻擊的抗性10%、所受治癒量10%，且每秒恢復HP30。</span><br><span class="small">要用：<a href="#item-90047">祕傳書-生命的觸動</a></span></td><td>3 轉</td><td>78 級學</td></tr>
@@ -2114,7 +2117,7 @@ PvP 活動進行中不能啟動內掛。</div>
 </table>
 </details>
 <details>
-<summary>煉獄騎士<span class="small muted">（人類戰士→騎士→闇騎士→煉獄騎士｜47 個技能，要書 14 個）</span></summary>
+<summary>煉獄騎士<span class="small muted">（人類戰士→騎士→闇騎士→煉獄騎士｜48 個技能，要書 14 個）</span></summary>
 <table class="t">
 <thead><tr><th>技能</th><th>轉職</th><th>等級</th></tr></thead>
 <tbody>
@@ -2156,6 +2159,7 @@ PvP 活動進行中不能啟動內掛。</div>
 <tr><td><strong>騎乘黃金獅</strong> <span class="tag">書</span><br><span class="small muted">騎乘黃金獅。</span><br><span class="small">要用：<a href="#item-90038">魔法書-騎乘黃金獅</a></span></td><td>3 轉</td><td>76 級學</td></tr>
 <tr><td><strong>鎖鍊直擊</strong><br><span class="small muted">將選擇的敵人捕獲至自己的位置並使其攻擊自己。</span></td><td>3 轉</td><td>76 級學<br><span class="small muted">最高 Lv3（84 級）</span></td></tr>
 <tr><td><strong>危機降伏</strong> <span class="tag">書</span><br><span class="small muted">減少受到要害刺擊攻擊的機率40%，並減少受到物理致命攻擊的機率50%。</span><br><span class="small">要用：<a href="#item-91485">祕傳書-危機降伏</a></span></td><td>3 轉</td><td>76 級學<br><span class="small muted">最高 Lv5（84 級）</span></td></tr>
+<tr><td><strong>橫掃精通</strong><br><span class="small muted">普通攻擊怪物時，同時攻擊附近最多2隻怪物。只有攻擊怪物時有效，要裝備劍、鈍器、細劍或古代劍。</span></td><td>3 轉</td><td>76 級學<br><span class="small muted">最高 Lv2（80 級）</span></td></tr>
 <tr><td><strong>復仇</strong> <span class="tag">書</span><br><span class="small muted">激起周圍敵群威力8784的攻擊慾望，並轉換目標。在30秒內增加自己的物理防禦力5400、魔法防禦力4050、對魔法消除攻擊的抗性50%，並減少移動速度40%。裝備盾牌時可使用。</span><br><span class="small">要用：<a href="#item-90046">祕傳書-復仇</a></span></td><td>3 轉</td><td>77 級學</td></tr>
 <tr><td><strong>禦魔術</strong><br><span class="small muted">在20分鐘內增加對魔法攻擊的抗性50%。</span></td><td>3 轉</td><td>77 級學</td></tr>
 <tr><td><strong>死亡的觸動</strong> <span class="tag">書</span><br><span class="small muted">犧牲自己的HP對敵人下達黑暗的詛咒。以25%的機率解除最多3個輔助加持狀態，並消耗CP50%，在2分鐘內降低CP最大值50%、所受治癒量10%，而減少對詛咒魔法的抗性10%。</span><br><span class="small">要用：<a href="#item-90048">祕傳書-死亡的觸動</a></span></td><td>3 轉</td><td>78 級學</td></tr>
@@ -2169,7 +2173,7 @@ PvP 活動進行中不能啟動內掛。</div>
 </table>
 </details>
 <details>
-<summary>伊娃神殿騎士<span class="small muted">（精靈戰士→精靈騎士→聖殿騎士→伊娃神殿騎士｜55 個技能，要書 14 個）</span></summary>
+<summary>伊娃神殿騎士<span class="small muted">（精靈戰士→精靈騎士→聖殿騎士→伊娃神殿騎士｜56 個技能，要書 14 個）</span></summary>
 <table class="t">
 <thead><tr><th>技能</th><th>轉職</th><th>等級</th></tr></thead>
 <tbody>
@@ -2219,6 +2223,7 @@ PvP 活動進行中不能啟動內掛。</div>
 <tr><td><strong>盾牌突擊</strong><br><span class="small muted">用盾牌加以衝擊。在物理攻擊力額外加以威力2608來攻擊前方的敵群。目標在5秒內陷入衝擊狀態。裝備盾牌時可使用。可Overhit。</span></td><td>3 轉</td><td>76 級學<br><span class="small muted">最高 Lv9（84 級）</span></td></tr>
 <tr><td><strong>鎖鍊直擊</strong><br><span class="small muted">將選擇的敵人捕獲至自己的位置並使其攻擊自己。</span></td><td>3 轉</td><td>76 級學<br><span class="small muted">最高 Lv3（84 級）</span></td></tr>
 <tr><td><strong>危機降伏</strong> <span class="tag">書</span><br><span class="small muted">減少受到要害刺擊攻擊的機率40%，並減少受到物理致命攻擊的機率50%。</span><br><span class="small">要用：<a href="#item-91485">祕傳書-危機降伏</a></span></td><td>3 轉</td><td>76 級學<br><span class="small muted">最高 Lv5（84 級）</span></td></tr>
+<tr><td><strong>橫掃精通</strong><br><span class="small muted">普通攻擊怪物時，同時攻擊附近最多2隻怪物。只有攻擊怪物時有效，要裝備劍、鈍器、細劍或古代劍。</span></td><td>3 轉</td><td>76 級學<br><span class="small muted">最高 Lv2（80 級）</span></td></tr>
 <tr><td><strong>復仇</strong> <span class="tag">書</span><br><span class="small muted">激起周圍敵群威力8784的攻擊慾望，並轉換目標。在30秒內增加自己的物理防禦力5400、魔法防禦力4050、對魔法消除攻擊的抗性50%，並減少移動速度40%。裝備盾牌時可使用。</span><br><span class="small">要用：<a href="#item-90046">祕傳書-復仇</a></span></td><td>3 轉</td><td>77 級學</td></tr>
 <tr><td><strong>禦魔術</strong><br><span class="small muted">在20分鐘內增加對魔法攻擊的抗性50%。</span></td><td>3 轉</td><td>77 級學</td></tr>
 <tr><td><strong>生命的觸動</strong> <span class="tag">書</span><br><span class="small muted">犧牲自己的HP來賦予神聖的祝福。恢復HP30%，而且在2分鐘內提升對輔助魔法消除攻擊的抗性40%、對詛咒魔法攻擊的抗性10%、所受治癒量10%，且每秒恢復HP30。</span><br><span class="small">要用：<a href="#item-90047">祕傳書-生命的觸動</a></span></td><td>3 轉</td><td>78 級學</td></tr>
@@ -2232,7 +2237,7 @@ PvP 活動進行中不能啟動內掛。</div>
 </table>
 </details>
 <details>
-<summary>席琳冥殿騎士<span class="small muted">（黑暗精靈戰士→沼澤騎士→席琳騎士→席琳冥殿騎士｜53 個技能，要書 16 個）</span></summary>
+<summary>席琳冥殿騎士<span class="small muted">（黑暗精靈戰士→沼澤騎士→席琳騎士→席琳冥殿騎士｜54 個技能，要書 16 個）</span></summary>
 <table class="t">
 <thead><tr><th>技能</th><th>轉職</th><th>等級</th></tr></thead>
 <tbody>
@@ -2280,6 +2285,7 @@ PvP 活動進行中不能啟動內掛。</div>
 <tr><td><strong>騎乘劍齒虎虎</strong> <span class="tag">書</span><br><span class="small muted">騎乘劍齒虎虎。</span><br><span class="small">要用：<a href="#item-90040">魔法書-騎乘劍齒虎虎</a></span></td><td>3 轉</td><td>76 級學</td></tr>
 <tr><td><strong>鎖鍊直擊</strong><br><span class="small muted">將選擇的敵人捕獲至自己的位置並使其攻擊自己。</span></td><td>3 轉</td><td>76 級學<br><span class="small muted">最高 Lv3（84 級）</span></td></tr>
 <tr><td><strong>危機降伏</strong> <span class="tag">書</span><br><span class="small muted">減少受到要害刺擊攻擊的機率40%，並減少受到物理致命攻擊的機率50%。</span><br><span class="small">要用：<a href="#item-91485">祕傳書-危機降伏</a></span></td><td>3 轉</td><td>76 級學<br><span class="small muted">最高 Lv5（84 級）</span></td></tr>
+<tr><td><strong>橫掃精通</strong><br><span class="small muted">普通攻擊怪物時，同時攻擊附近最多2隻怪物。只有攻擊怪物時有效，要裝備劍、鈍器、細劍或古代劍。</span></td><td>3 轉</td><td>76 級學<br><span class="small muted">最高 Lv2（80 級）</span></td></tr>
 <tr><td><strong>復仇</strong> <span class="tag">書</span><br><span class="small muted">激起周圍敵群威力8784的攻擊慾望，並轉換目標。在30秒內增加自己的物理防禦力5400、魔法防禦力4050、對魔法消除攻擊的抗性50%，並減少移動速度40%。裝備盾牌時可使用。</span><br><span class="small">要用：<a href="#item-90046">祕傳書-復仇</a></span></td><td>3 轉</td><td>77 級學</td></tr>
 <tr><td><strong>禦魔術</strong><br><span class="small muted">在20分鐘內增加對魔法攻擊的抗性50%。</span></td><td>3 轉</td><td>77 級學</td></tr>
 <tr><td><strong>死亡的觸動</strong> <span class="tag">書</span><br><span class="small muted">犧牲自己的HP對敵人下達黑暗的詛咒。以25%的機率解除最多3個輔助加持狀態，並消耗CP50%，在2分鐘內降低CP最大值50%、所受治癒量10%，而減少對詛咒魔法的抗性10%。</span><br><span class="small">要用：<a href="#item-90048">祕傳書-死亡的觸動</a></span></td><td>3 轉</td><td>78 級學</td></tr>
@@ -2637,7 +2643,7 @@ PvP 活動進行中不能啟動內掛。</div>
 </table>
 </details>
 <details>
-<summary>末日使者<span class="small muted">（真闇天使士兵→裝甲突襲兵→狂戰士→末日使者｜33 個技能，要書 7 個）</span></summary>
+<summary>末日使者<span class="small muted">（真闇天使士兵→裝甲突襲兵→狂戰士→末日使者｜34 個技能，要書 7 個）</span></summary>
 <table class="t">
 <thead><tr><th>技能</th><th>轉職</th><th>等級</th></tr></thead>
 <tbody>
@@ -2672,6 +2678,7 @@ PvP 活動進行中不能啟動內掛。</div>
 <tr><td><strong>魔法破壞</strong> <span class="tag">書</span><br><span class="small muted">在30秒內減少敵人的魔法攻擊力23%。</span><br><span class="small">要用：<a href="#item-91920">祕傳書-魔法破壞</a></span></td><td>3 轉</td><td>76 級學<br><span class="small muted">最高 Lv5（84 級）</span></td></tr>
 <tr><td><strong>最終秘密</strong> <span class="tag">書</span><br><span class="small muted">在30秒內使用隱藏的祕傳，來增加物理技能威力10%、PVP時一般攻擊傷害8%。</span><br><span class="small">要用：<a href="#item-90080">祕傳書-最終秘密</a></span></td><td>3 轉</td><td>76 級學</td></tr>
 <tr><td><strong>騎乘獅鷲</strong> <span class="tag">書</span><br><span class="small muted">騎乘獅鷲。</span><br><span class="small">要用：<a href="#item-91946">魔法書-騎乘獅鷲</a></span></td><td>3 轉</td><td>76 級學</td></tr>
+<tr><td><strong>橫掃精通</strong><br><span class="small muted">普通攻擊怪物時，同時攻擊附近最多1隻怪物。只有攻擊怪物時有效，要裝備劍、鈍器、細劍或古代劍。</span></td><td>3 轉</td><td>76 級學</td></tr>
 <tr><td><strong>血腥之魂</strong><br><span class="small muted">PvP 時物理傷害增加7%。</span></td><td>3 轉</td><td>90 級學<br><span class="small muted">最高 Lv3（99 級）</span></td></tr>
 <tr><td><strong>狂戰士之魂</strong><br><span class="small muted">30分鐘內物理攻擊力增加7%，普通攻擊與物理技能的致命攻擊傷害增加7%，物理技能MP消耗量增加10%。消耗5個精靈礦石。</span></td><td>3 轉</td><td>90 級學<br><span class="small muted">最高 Lv3（99 級）</span></td></tr>
 </tbody>
@@ -3398,7 +3405,7 @@ PvP 活動進行中不能啟動內掛。</div>
 </table>
 </details>
 <details>
-<summary>追魂使<span class="small muted">（真闇天使士兵→探魂者→碎魂者→追魂使｜37 個技能，要書 6 個）</span></summary>
+<summary>追魂使<span class="small muted">（真闇天使士兵→探魂者→碎魂者→追魂使｜38 個技能，要書 6 個）</span></summary>
 <table class="t">
 <thead><tr><th>技能</th><th>轉職</th><th>等級</th></tr></thead>
 <tbody>
@@ -3435,6 +3442,7 @@ PvP 活動進行中不能啟動內掛。</div>
 <tr><td><strong>絕音</strong><br><span class="small muted">封印敵人的聲音，並在3秒內封鎖魔法。</span></td><td>3 轉</td><td>76 級學<br><span class="small muted">最高 Lv5（84 級）</span></td></tr>
 <tr><td><strong>強雷屏障</strong> <span class="tag">書</span><br><span class="small muted">在30秒內展開閃電防護層。對攻擊自己的目標機率性在3秒內施以麻痺效果。</span><br><span class="small">要用：<a href="#item-91922">祕傳書-強雷屏障</a></span></td><td>3 轉</td><td>76 級學<br><span class="small muted">最高 Lv5（84 級）</span></td></tr>
 <tr><td><strong>騎乘獅鷲</strong> <span class="tag">書</span><br><span class="small muted">騎乘獅鷲。</span><br><span class="small">要用：<a href="#item-91946">魔法書-騎乘獅鷲</a></span></td><td>3 轉</td><td>76 級學</td></tr>
+<tr><td><strong>橫掃精通</strong><br><span class="small muted">普通攻擊怪物時，同時攻擊附近最多2隻怪物。只有攻擊怪物時有效，要裝備劍、鈍器、細劍或古代劍。</span></td><td>3 轉</td><td>76 級學<br><span class="small muted">最高 Lv2（80 級）</span></td></tr>
 <tr><td><strong>閃逝</strong><br><span class="small muted">傳送至後方。</span></td><td>3 轉</td><td>80 級學</td></tr>
 <tr><td><strong>奧祕之盾</strong> <span class="tag">書</span><br><span class="small muted">在30秒內抵銷自己所受到的傷害60%，並將其剩下無法抵銷的部分轉為消耗為MP。當MP成為0的話，技能的效果就會消失。</span><br><span class="small">要用：<a href="#item-90086">祕傳書-奧祕之盾</a></span></td><td>3 轉</td><td>80 級學<br><span class="small muted">最高 Lv5（84 級）</span></td></tr>
 <tr><td><strong>虛空毀滅</strong><br><span class="small muted">對目標造成威力230的暗屬性魔法傷害，並使其10秒內魔法防禦力減少10%、受到的魔法致命攻擊率增加3%。</span></td><td>3 轉</td><td>90 級學<br><span class="small muted">最高 Lv3（99 級）</span></td></tr>
@@ -3514,7 +3522,7 @@ PvP 活動進行中不能啟動內掛。</div>
 <tr><td><strong>雪白刺客變身</strong><br><span class="small muted">在20分鐘內增加HP最大值/MP最大值7%、物理命中/魔法命中2、物理攻擊力/魔法攻擊力/物理防禦力/魔法防禦力3%、攻擊速度5%、魔法致命攻擊率20、移動速度5。 &lt;消耗道具&gt; 元素石：8個。 &lt;故事&gt; 魯因的低階貴族出身的艾瑞卡 肯 偉柏成為齊格海特的左右手為了不讓黑暗刺客集團披露於外，並可以執行任務便組成了雪白刺客集團，主要用來轉移外界目光...</span></td><td>2 轉</td><td>70 級學</td></tr>
 <tr><td><strong>敏捷禁制咒</strong><br><span class="small muted">在10秒內減少敵人的物理攻擊力23%、移動速度20。</span></td><td>3 轉</td><td>76 級學<br><span class="small muted">最高 Lv5（84 級）</span></td></tr>
 <tr><td><strong>魔力禁制咒</strong><br><span class="small muted">在10秒內減少敵人的魔法攻擊力23%、魔法速度20%。</span></td><td>3 轉</td><td>76 級學<br><span class="small muted">最高 Lv5（84 級）</span></td></tr>
-<tr><td><strong>能力共享</strong> <span class="tag">書</span><br><span class="small muted">將召喚士的能力轉移給使魔。以召喚士的能力為基準，將物理攻擊力/魔法攻擊力/物理防禦力/魔法防禦力70%、攻擊速度/魔法速度60%、HP最大值/MP最大值50%轉移給使魔。</span><br><span class="small">要用：<a href="#item-90131">祕傳書-能力共享</a></span></td><td>3 轉</td><td>76 級學<br><span class="small muted">最高 Lv5（84 級）</span></td></tr>
+<tr><td><strong>能力共享</strong> <span class="tag">書</span><br><span class="small muted">將召喚士的能力轉移給使魔。以召喚士的能力為基準，將物理攻擊力/魔法攻擊力/物理防禦力/魔法防禦力70%、攻擊速度/魔法速度60%、HP最大值/MP最大值50%轉移給使魔。 另外將召喚士的打怪（PvE）傷害加成轉移給使魔，物理傷害為5.5倍、魔法傷害為1倍。</span><br><span class="small">要用：<a href="#item-90131">祕傳書-能力共享</a></span></td><td>3 轉</td><td>76 級學<br><span class="small muted">最高 Lv8（99 級）</span></td></tr>
 <tr><td><strong>騎乘黃金獅</strong> <span class="tag">書</span><br><span class="small muted">騎乘黃金獅。</span><br><span class="small">要用：<a href="#item-90038">魔法書-騎乘黃金獅</a></span></td><td>3 轉</td><td>76 級學</td></tr>
 <tr><td><strong>召喚皇后貓</strong> <span class="tag">書</span><br><span class="small muted">召喚使魔皇后貓。召喚時會消耗16個魔精石。</span><br><span class="small">要用：<a href="#item-91203">祕傳書-召喚皇后貓</a></span></td><td>3 轉</td><td>77 級學<br><span class="small muted">最高 Lv6（85 級）</span></td></tr>
 <tr><td><strong>召喚國王貓</strong><br><span class="small muted">召喚國王貓。召喚時會消耗16個魔精石。</span></td><td>3 轉</td><td>77 級學<br><span class="small muted">最高 Lv6（85 級）</span></td></tr>
@@ -3592,7 +3600,7 @@ PvP 活動進行中不能啟動內掛。</div>
 <tr><td><strong>雪白刺客變身</strong><br><span class="small muted">在20分鐘內增加HP最大值/MP最大值7%、物理命中/魔法命中2、物理攻擊力/魔法攻擊力/物理防禦力/魔法防禦力3%、攻擊速度5%、魔法致命攻擊率20、移動速度5。 &lt;消耗道具&gt; 元素石：8個。 &lt;故事&gt; 魯因的低階貴族出身的艾瑞卡 肯 偉柏成為齊格海特的左右手為了不讓黑暗刺客集團披露於外，並可以執行任務便組成了雪白刺客集團，主要用來轉移外界目光...</span></td><td>2 轉</td><td>70 級學</td></tr>
 <tr><td><strong>敏捷禁制咒</strong><br><span class="small muted">在10秒內減少敵人的物理攻擊力23%、移動速度20。</span></td><td>3 轉</td><td>76 級學<br><span class="small muted">最高 Lv5（84 級）</span></td></tr>
 <tr><td><strong>魔力禁制咒</strong><br><span class="small muted">在10秒內減少敵人的魔法攻擊力23%、魔法速度20%。</span></td><td>3 轉</td><td>76 級學<br><span class="small muted">最高 Lv5（84 級）</span></td></tr>
-<tr><td><strong>能力共享</strong> <span class="tag">書</span><br><span class="small muted">將召喚士的能力轉移給使魔。以召喚士的能力為基準，將物理攻擊力/魔法攻擊力/物理防禦力/魔法防禦力70%、攻擊速度/魔法速度60%、HP最大值/MP最大值50%轉移給使魔。</span><br><span class="small">要用：<a href="#item-90131">祕傳書-能力共享</a></span></td><td>3 轉</td><td>76 級學<br><span class="small muted">最高 Lv5（84 級）</span></td></tr>
+<tr><td><strong>能力共享</strong> <span class="tag">書</span><br><span class="small muted">將召喚士的能力轉移給使魔。以召喚士的能力為基準，將物理攻擊力/魔法攻擊力/物理防禦力/魔法防禦力70%、攻擊速度/魔法速度60%、HP最大值/MP最大值50%轉移給使魔。 另外將召喚士的打怪（PvE）傷害加成轉移給使魔，物理傷害為5.5倍、魔法傷害為1倍。</span><br><span class="small">要用：<a href="#item-90131">祕傳書-能力共享</a></span></td><td>3 轉</td><td>76 級學<br><span class="small muted">最高 Lv8（99 級）</span></td></tr>
 <tr><td><strong>騎乘飛馬</strong> <span class="tag">書</span><br><span class="small muted">騎乘飛馬。</span><br><span class="small">要用：<a href="#item-90039">魔法書-騎乘飛馬</a></span></td><td>3 轉</td><td>76 級學</td></tr>
 <tr><td><strong>召喚天使獨角獸</strong> <span class="tag">書</span><br><span class="small muted">召喚使魔天使獨角獸。召喚時會消耗16個魔精石。</span><br><span class="small">要用：<a href="#item-91204">祕傳書-召喚天使獨角獸</a></span></td><td>3 轉</td><td>77 級學<br><span class="small muted">最高 Lv6（85 級）</span></td></tr>
 <tr><td><strong>召喚輝煌獨角獸</strong><br><span class="small muted">召喚輝煌獨角獸。召喚時會消耗16個魔精石。</span></td><td>3 轉</td><td>77 級學<br><span class="small muted">最高 Lv6（85 級）</span></td></tr>
@@ -3676,7 +3684,7 @@ PvP 活動進行中不能啟動內掛。</div>
 <tr><td><strong>雪白刺客變身</strong><br><span class="small muted">在20分鐘內增加HP最大值/MP最大值7%、物理命中/魔法命中2、物理攻擊力/魔法攻擊力/物理防禦力/魔法防禦力3%、攻擊速度5%、魔法致命攻擊率20、移動速度5。 &lt;消耗道具&gt; 元素石：8個。 &lt;故事&gt; 魯因的低階貴族出身的艾瑞卡 肯 偉柏成為齊格海特的左右手為了不讓黑暗刺客集團披露於外，並可以執行任務便組成了雪白刺客集團，主要用來轉移外界目光...</span></td><td>2 轉</td><td>70 級學</td></tr>
 <tr><td><strong>敏捷禁制咒</strong><br><span class="small muted">在10秒內減少敵人的物理攻擊力23%、移動速度20。</span></td><td>3 轉</td><td>76 級學<br><span class="small muted">最高 Lv5（84 級）</span></td></tr>
 <tr><td><strong>魔力禁制咒</strong><br><span class="small muted">在10秒內減少敵人的魔法攻擊力23%、魔法速度20%。</span></td><td>3 轉</td><td>76 級學<br><span class="small muted">最高 Lv5（84 級）</span></td></tr>
-<tr><td><strong>能力共享</strong> <span class="tag">書</span><br><span class="small muted">將召喚士的能力轉移給使魔。以召喚士的能力為基準，將物理攻擊力/魔法攻擊力/物理防禦力/魔法防禦力70%、攻擊速度/魔法速度60%、HP最大值/MP最大值50%轉移給使魔。</span><br><span class="small">要用：<a href="#item-90131">祕傳書-能力共享</a></span></td><td>3 轉</td><td>76 級學<br><span class="small muted">最高 Lv5（84 級）</span></td></tr>
+<tr><td><strong>能力共享</strong> <span class="tag">書</span><br><span class="small muted">將召喚士的能力轉移給使魔。以召喚士的能力為基準，將物理攻擊力/魔法攻擊力/物理防禦力/魔法防禦力70%、攻擊速度/魔法速度60%、HP最大值/MP最大值50%轉移給使魔。 另外將召喚士的打怪（PvE）傷害加成轉移給使魔，物理傷害為5.5倍、魔法傷害為1倍。</span><br><span class="small">要用：<a href="#item-90131">祕傳書-能力共享</a></span></td><td>3 轉</td><td>76 級學<br><span class="small muted">最高 Lv8（99 級）</span></td></tr>
 <tr><td><strong>騎乘劍齒虎虎</strong> <span class="tag">書</span><br><span class="small muted">騎乘劍齒虎虎。</span><br><span class="small">要用：<a href="#item-90040">魔法書-騎乘劍齒虎虎</a></span></td><td>3 轉</td><td>76 級學</td></tr>
 <tr><td><strong>召喚夜靈</strong> <span class="tag">書</span><br><span class="small muted">召喚使魔夜靈。召喚時會消耗16個魔精石。</span><br><span class="small">要用：<a href="#item-91205">祕傳書-召喚夜靈</a></span></td><td>3 轉</td><td>77 級學<br><span class="small muted">最高 Lv6（85 級）</span></td></tr>
 <tr><td><strong>召喚幽冥之主</strong><br><span class="small muted">召喚幽冥之主。召喚時會消耗16個魔精石。</span></td><td>3 轉</td><td>77 級學<br><span class="small muted">最高 Lv6（85 級）</span></td></tr>
@@ -3989,7 +3997,7 @@ PvP 活動進行中不能啟動內掛。</div>
 </table>
 </details>
 <details>
-<summary>伊娃吟遊詩人<span class="small muted">（精靈戰士→精靈騎士→劍術詩人→伊娃吟遊詩人｜46 個技能，要書 8 個）</span></summary>
+<summary>伊娃吟遊詩人<span class="small muted">（精靈戰士→精靈騎士→劍術詩人→伊娃吟遊詩人｜47 個技能，要書 8 個）</span></summary>
 <table class="t">
 <thead><tr><th>技能</th><th>轉職</th><th>等級</th></tr></thead>
 <tbody>
@@ -4033,6 +4041,7 @@ PvP 活動進行中不能啟動內掛。</div>
 <tr><td><strong>復仇之歌</strong><br><span class="small muted">在24小時內賦予隊伍成員能將所受的傷害20%轉移給敵人的能力。若在有其他詩歌/劍舞效果的狀態下唱歌，會額外增加MP的消耗。</span></td><td>2 轉</td><td>74 級學</td></tr>
 <tr><td><strong>致命衝擊</strong><br><span class="small muted">在物理攻擊力增加威力3194來攻擊敵人，並在10秒內減少物理防禦力23%。裝備劍/鈍器/雙刀時可以使用。可Overhit。</span></td><td>3 轉</td><td>76 級學<br><span class="small muted">最高 Lv8（84 級）</span></td></tr>
 <tr><td><strong>騎乘飛馬</strong> <span class="tag">書</span><br><span class="small muted">騎乘飛馬。</span><br><span class="small">要用：<a href="#item-90039">魔法書-騎乘飛馬</a></span></td><td>3 轉</td><td>76 級學</td></tr>
+<tr><td><strong>橫掃精通</strong><br><span class="small muted">普通攻擊怪物時，同時攻擊附近最多2隻怪物。只有攻擊怪物時有效，要裝備劍、鈍器、細劍或古代劍。</span></td><td>3 轉</td><td>76 級學<br><span class="small muted">最高 Lv2（80 級）</span></td></tr>
 <tr><td><strong>奮迅之歌</strong> <span class="tag">書</span><br><span class="small muted">在24小時內降低所有隊員施展物理/魔法/詩歌/劍舞技能的MP消耗量10%、縮短物理技能/魔法技能的再使用冷卻時間25%。若在有其他詩歌/劍舞效果的狀態下唱歌，會額外增加MP的消耗。</span><br><span class="small">要用：<a href="#item-90090">祕傳書-奮迅之歌</a></span></td><td>3 轉</td><td>77 級學<br><span class="small muted">最高 Lv2（84 級）</span></td></tr>
 <tr><td><strong>鬥者之歌</strong> <span class="tag">書</span><br><span class="small muted">在24小時內降低所有隊員物理/詩歌/劍舞技能的MP消耗量20%、物理/詩歌/劍舞技能的再使用冷卻時間10%。若在有詩歌/劍舞效果的狀態下唱歌，會額外增加MP的消耗。</span><br><span class="small">要用：<a href="#item-90091">祕傳書-鬥者之歌</a></span></td><td>3 轉</td><td>78 級學</td></tr>
 <tr><td><strong>寂靜之歌</strong> <span class="tag">書</span><br><span class="small muted">歌唱寂靜之歌。在10秒內封鎖敵群全部的物理技能/魔法技能。</span><br><span class="small">要用：<a href="#item-90092">祕傳書-寂靜之歌</a></span></td><td>3 轉</td><td>79 級學<br><span class="small muted">最高 Lv3（83 級）</span></td></tr>
@@ -4251,7 +4260,6 @@ PvP 活動進行中不能啟動內掛。</div>
 </tbody>
 </table>
 </details>
-
 
 <h3 id="quest-subclass">副職業</h3>
 <p>找下表的二轉職業導師，選「副職業」。不用任務、道具或金幣。也可以在社群看板「職業 → 副職業添加」直接添加、切換、重選（規則一樣，2026-11-25 起野外也能用，戰鬥中不行）。<strong>布告欄不用找導師，闇天使職業（狂戰士、碎魂者、弩弓遊俠）也只能在布告欄加</strong>，因為沒有導師負責闇天使。</p>
@@ -4867,7 +4875,8 @@ PvP 活動進行中不能啟動內掛。</div>
 <h3 id="inst-raid-berserk">狂暴、極限屏障與死亡騎士</h3>
 <ul>
 <li><strong>狂暴</strong>：一般首領（含戈爾德柏、四大陵墓首領）第一次被攻擊後 10 分鐘，畫面會警告「5 分鐘後狂暴」；第 15 分鐘首領施放「回憶中的狩獵之盾」，5 分鐘內物攻、魔攻 ×6，物防、魔防 ×4，攻擊、施法速度 ×1.5，移動速度 +50，HP、MP 恢復 ×4。效果結束後再被攻擊會重新計時。史詩首領和副本首領不會狂暴。</li>
-<li><strong>極限屏障</strong>：138 隻 50～92 級的狩獵首領（例如席琳的死神 卡布里歐、柯爾能、莉莉絲、亞納、四隻 92 級祭司）血量降到 90%、60%、30% 時，各開一次綠色的「極限屏障」，期間完全無敵、打不出傷害。<strong>49 級以下的首領都沒有屏障</strong>；50 級以上也有 8 隻沒有：提瑪克祭司長 拉葛斯（57）、席琳的祭司 希瑟雷蒙（65）、戈爾德柏（83）、血腥祭司 茹德圖、安塔瑞斯的祭司 柯隆、黑卡特普雷斯（86）、柯林姆（88）、智天使 加洛西亞（89）。史詩首領沒有極限屏障；每週世界首領的屏障規則不同（見「每週世界首領」）。<strong>20 秒內被攻擊滿規定次數</strong>就會破盾、馬上可以繼續打，同時清掉首領身上可以解除的增益：69 級以下的首領 <strong>120 次</strong>，70 級以上 <strong>300 次</strong>，莉莉絲、亞納、四隻 92 級祭司 <strong>400 次</strong>；沒破盾的話首領 HP、MP 回滿，從 90% 重來。一般攻擊每一下（沒打中也算）、攻擊技能每打中一次、召喚獸與寵物的攻擊都算一次，人越多越好破：攻擊速度到上限時，雙刀每秒約 6 次、其他近戰武器約 3 次，70 級以上的首領大約要 3 個雙刀或 6～7 個其他近戰一起打，莉莉絲、亞納、四祭司建議組滿隊再打。</li>
+<li><strong>極限屏障</strong>：138 隻 50～92 級的狩獵首領（例如席琳的死神 卡布里歐、柯爾能、莉莉絲、亞納、四隻 92 級祭司）血量降到 90%、60%、30% 時，各開一次綠色的「極限屏障」，期間完全無敵、打不出傷害。<strong>49 級以下的首領都沒有屏障</strong>；50 級以上也有 8 隻沒有：提瑪克祭司長 拉葛斯（57）、席琳的祭司 希瑟雷蒙（65）、戈爾德柏（83）、血腥祭司 茹德圖、安塔瑞斯的祭司 柯隆、黑卡特普雷斯（86）、柯林姆（88）、智天使 加洛西亞（89）。史詩首領裡，<strong>巨蟻女王、核心、奧爾芬、札肯也有極限屏障</strong>（2026-12-24 起，300 次），巴溫、安塔瑞斯沒有；每週世界首領的屏障規則不同（見「每週世界首領」）。<strong>20 秒內被攻擊滿規定次數</strong>就會破盾、馬上可以繼續打，同時清掉首領身上可以解除的增益：69 級以下的首領 <strong>120 次</strong>，70 級以上 <strong>300 次</strong>，莉莉絲、亞納、四隻 92 級祭司 <strong>400 次</strong>；沒破盾的話首領 HP、MP 回滿，從 90% 重來。一般攻擊每一下（沒打中也算）、攻擊技能每打中一次、召喚獸與寵物的攻擊都算一次，人越多越好破：攻擊速度到上限時，雙刀每秒約 6 次、其他近戰武器約 3 次，70 級以上的首領大約要 3 個雙刀或 6～7 個其他近戰一起打，莉莉絲、亞納、四祭司建議組滿隊再打。</li>
+<li><strong>扣最大 HP 與吸血限制（2026-12-24 起）</strong>：冒險手冊首領圖鑑第五章最後兩頁的 12 隻，每打中你一下（普攻和攻擊技能都算，沒打中不算），除了原本的傷害，還會<strong>再扣你最大 HP 的 5%</strong>，防禦再高也擋不掉。<strong>莉莉絲、亞納（91）、四隻 92 級祭司</strong>：打牠們吸血無效、吸魔減半，狀態列會出現「吸血封鎖」；<strong>永生救贖者 瑪蒂（87）、柯爾能、柯林姆（88）、牛角將軍 勾爾昆達、智天使 加洛西亞（89）</strong>：吸血剩一半、吸魔照舊，狀態列會出現「吸血壓制」；<strong>懲罰之火 斯萊爾（89）</strong>：吸血照舊，但牠的手下會幫牠上「還擊」，把你打的傷害反彈 20% 給你。打這 12 隻請帶補師與藥水。其他狩獵首領不變。</li>
 <li><strong>死亡騎士</strong>：野外 20～79 級的一般首領被打倒時，有 10% 機率出現「死亡騎士」（狩獵靈魂搶奪者，依首領等級為 25／35／45／55／65／75 級），會主動攻擊打倒首領的人，15 分鐘後消失。它本身也算首領，會掉強化卷軸等道具。</li>
 </ul>
 
