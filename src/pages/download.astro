@@ -35,7 +35,7 @@ const trouble = [
   { q: 'Google 雲端硬碟顯示下載次數過多', a: '熱門檔案短時間內被大量下載時，Google 會暫時限制下載。請改用另一個載點，或隔天再試。' },
   { q: '防毒軟體刪除或阻擋 L2.exe', a: '本服的 L2.exe 是修改過的版本，部分防毒軟體會誤判。請把遊戲資料夾加入防毒軟體的排除清單，再重新解壓縮登錄器補丁。' },
   { q: '跳出「Windows 已保護您的電腦」', a: '按「其他資訊」→「仍要執行」。這是因為檔案沒有商業數位簽章，不代表有毒。' },
-  { q: '執行後沒有反應或閃退', a: '請以系統管理員身分執行 L2.exe，並更新顯示卡驅動程式、安裝 DirectX 9.0c 執行階段。' },
+  { q: '執行後沒有反應或閃退', a: '先看資料夾是不是變成 system 裡面又一個 system，是的話照上面的安裝教學圖搬出來就好。位置沒錯還是打不開，請以系統管理員身分執行 L2.exe，並更新顯示卡驅動程式、安裝 DirectX 9.0c 執行階段。' },
   { q: '無法連線或登入失敗', a: '先確認已經套用最新的登錄器補丁，再看是不是例行維護時間（每週一、四、六 21:00），並留意 Discord 的臨時維護公告。' },
   { q: '道具、技能名稱空白或顯示錯誤', a: '登錄器補丁沒有套用完整。請下載最新版，把整個 system 資料夾覆蓋到遊戲資料夾，不要只挑部分檔案。' },
   { q: '第 6 個視窗進入遊戲後被踢出', a: '同一台電腦最多同時開啟 5 個遊戲視窗，第 6 個視窗會在約 5 秒後登出。' },
@@ -176,6 +176,19 @@ const trouble = [
           }
         </aside>
       </div>
+      <figure class="guide-fig" id="install-guide">
+        <a class="guide-fig__link" href={url('/install-guide.webp')} target="_blank" rel="noopener">
+          <img
+            src={url('/install-guide.webp')}
+            width="2100"
+            height="3525"
+            loading="lazy"
+            alt="遊戲安裝教學圖：主程式和補丁都要下載。先解壓縮主程式，再把 system.rar 放進「LineageII嗜血」資料夾，按右鍵選「解壓縮至此」，不要選「解壓縮到 system\」，否則會變成 system 裡面又一個 system，點 L2 沒有反應。已經變成兩層時，把最裡面 system 的檔案全部剪下，貼到上一層的 system 就好。"
+          />
+          <span class="sr-only">（另開新視窗看大圖）</span>
+        </a>
+        <figcaption class="guide-fig__cap">點圖可以看大圖</figcaption>
+      </figure>
     </div>
   </section>
 
@@ -423,6 +436,27 @@ const trouble = [
   }
   .patch-how__btn {
     margin-top: 22px;
+  }
+
+  /* ---------- 安裝教學圖（public/install-guide.webp，原稿在伺服器專案 promo/安裝教學.html） ---------- */
+  .guide-fig {
+    max-width: 820px;
+    margin: 32px auto 0;
+  }
+  .guide-fig__link {
+    display: block;
+    box-shadow: var(--shadow-3);
+  }
+  .guide-fig img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .guide-fig__cap {
+    margin-top: 10px;
+    font-size: 0.92rem;
+    text-align: center;
+    color: var(--ink-2);
   }
 
   /* ---------- 建議配備與疑難排解 ---------- */
