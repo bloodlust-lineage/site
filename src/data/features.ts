@@ -59,7 +59,7 @@ export const featureGroups: FeatureGroup[] = [
     title: '自動化與便利',
     lede: '把重複的事交給系統，把時間留給首領、攻城與夥伴。',
     items: [
-      { icon: 'bot', title: '內掛自動狩獵', desc: '免費、所有等級都能用。自動找怪、技能策略、補血補藍、自動回收、隊伍管理，設定登出自動保存。', tag: '免費', cmd: '.內掛' },
+      { icon: 'bot', title: '內掛自動狩獵', desc: '免費、所有等級都能用。自動找怪、技能策略、補血補藍、自動回收、隊伍管理，設定登出自動保存。', tag: '免費', cmd: '.掛機' },
       { icon: 'potion', title: '自動喝水', desc: 'HP／MP／CP 低於設定百分比時自動使用背包藥水，任何時候都有效。', cmd: '.acp' },
       { icon: 'loot', title: '自動撿取', desc: '一般怪物掉落的金幣與物品直接進背包，組隊時依分配方式發放。' },
       { icon: 'shop', title: '離線商店', desc: '開好個人商店再輸入指令即可離線擺攤，1 級起免費、任何地點都能開，伺服器重啟後自動恢復。', cmd: '.offline' },
