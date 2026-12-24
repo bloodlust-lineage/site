@@ -10,13 +10,14 @@ import { gearTiers, tierForLevel } from '../data/gear';
 import { url } from '../lib/url';
 
 const boardMenu = [
-  ['綜合功能', '伺服器設定說明、掉落搜索、領取天幣、購買高級會員、單體／隊伍迴歸、常用 NPC'],
-  ['商店', '一般裝備（金幣）、守護裝備、L-Coin 商城、出席幣兌換所、精煉系統、出售物品、倉庫'],
+  ['綜合功能', '活動行事曆、冒險手冊、伺服器設定、掉落搜尋、常用 NPC、購買高級會員、單體／隊伍迴歸、召集隊員'],
+  ['商店', '一般裝備與守護裝備（金幣）、贊助商城、L-Coin 商城、出席幣兌換所、精煉系統、嗜血勳章、出售物品、整批結晶化、倉庫'],
   ['傳送', '全地圖免費傳送：城鎮村莊、練級推薦、高等／高階獵場、傲慢之塔、狩獵首領、史詩首領'],
   ['輔助魔法', '單項或套餐輔助、自訂 8 組套餐、治癒（補滿 HP／MP／CP）、清除增益'],
   ['統計排行', 'PK、PvP、等級、金幣、在線時間、奧林匹亞，各前 15 名'],
-  ['職業', '主職業變更、副職業添加與切換、靈魂結晶進度、英雄與奧林匹亞說明'],
-  ['服務', '性向重置、背包倉庫擴充、血盟聲望、名稱與稱號顏色、特殊升級、稀有升級、更名'],
+  ['職業', '主職業變更、副職業功能（添加與切換）、降低等級、靈魂結晶進度、英雄與奧林匹亞說明'],
+  ['服務', '性向重置、背包倉庫擴充、血盟聲望、名稱與稱號顏色、特殊升級、稀有升級、更名、更改性別、序號兌換'],
+  ['角色資料', '目前倍率與經驗加成、角色資訊、個人設定、角色修復、活動報名'],
 ];
 
 /** 練功地點：依起始等級標上那個階段穿的裝備等級 */
@@ -75,7 +76,7 @@ const spots = levelSpots.map(([lv, place]) => ({ lv, place, tier: tierForLevel(p
       <SectionHead
         title="新手禮物"
         id="g-gift"
-        desc="建立角色時就已經放在背包裡（部分已穿在身上）。標示「限時 30 日」的道具從建立角色開始倒數，到期自動消失。"
+        desc="建立角色時就已經放在背包裡（部分已穿在身上）。標示「限時 30 日」的道具從建立角色開始倒數（套裝禮盒從打開時開始），到期自動消失。"
       />
       <div class="g-two">
         <div class="table-wrap">
@@ -130,7 +131,7 @@ const spots = levelSpots.map(([lv, place]) => ({ lv, place, tier: tierForLevel(p
       <SectionHead
         title="各等級練功地點"
         id="g-spots"
-        desc="布告欄「傳送 → 練級推薦」可以免費直接傳送。一般怪物幾乎不掉 B 級以下成品與材料，D、C 級裝備直接用金幣在布告欄購買最快，製作材料請靠回收（Spoil）。"
+        desc="布告欄「傳送 → 練級推薦」可以免費直接傳送。一般怪物幾乎不掉 B 級以下成品與材料，D～A 級裝備直接用金幣在布告欄購買最快，製作材料請靠回收（Spoil）。"
       />
       <ol class="spots">
         {
@@ -177,7 +178,7 @@ const spots = levelSpots.map(([lv, place]) => ({ lv, place, tier: tierForLevel(p
             <kbd>B</kbd>
           </p>
           <p class="bwin__name">社群布告欄</p>
-          <p class="bwin__hint">七個分頁，走到哪裡都能打開</p>
+          <p class="bwin__hint">八個分頁，走到哪裡都能打開</p>
         </div>
         <ul class="bwin__grid">
           {
@@ -515,7 +516,7 @@ const spots = levelSpots.map(([lv, place]) => ({ lv, place, tier: tierForLevel(p
   }
   .bwin__grid {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 12px;
     padding: 16px 20px 20px;
   }
@@ -681,6 +682,9 @@ const spots = levelSpots.map(([lv, place]) => ({ lv, place, tier: tierForLevel(p
     }
     .bwin__grid {
       grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .bwin__item--more {
+      grid-column: 1 / -1;
     }
     .cmds {
       grid-template-columns: 1fr;

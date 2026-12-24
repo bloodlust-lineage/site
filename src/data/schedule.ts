@@ -65,7 +65,7 @@ export const schedule: ScheduleEvent[] = [
     start: '20:00',
     end: '21:00',
     kind: 'siege',
-    desc: '每週日 20:00 開打，持續 1 小時，每場最多 20 個血盟參加。攻城戰中死亡不扣經驗。',
+    desc: '每週日 20:00 開打，持續 1 小時，攻方、守方各最多 20 個血盟。參戰的血盟在攻城區域內死亡不扣經驗。',
   },
   {
     id: 'last-hero',
@@ -74,7 +74,7 @@ export const schedule: ScheduleEvent[] = [
     days: [1, 2, 3, 4, 5, 6],
     start: '20:30',
     kind: 'pvp',
-    desc: '61～99 級、至少 5 人開打，各自為戰、死亡 3 次出局。每擊殺 1 人得 1 萬金幣，存活到最後得 30 萬金幣＋20 Lcoin。',
+    desc: '61～99 級、至少 5 人開打，各自為戰、死亡 3 次出局。每擊殺 1 人得 1 萬金幣，存活到最後（至少擊殺 1 人）得 30 萬金幣＋20 Lcoin。',
   },
   {
     id: 'restart',
@@ -101,7 +101,7 @@ export const schedule: ScheduleEvent[] = [
     days: [3, 5],
     start: '21:30',
     kind: 'pvp',
-    desc: '40～99 級、至少 6 人開打，隨機分紅藍兩隊比擊殺數。勝隊 20 萬金幣＋150 Lcoin，敗隊 5 萬金幣＋80 Lcoin。',
+    desc: '40～99 級、至少 6 人開打，隨機分紅藍兩隊比擊殺數。勝隊 20 萬金幣＋150 Lcoin，敗隊（自己至少擊殺 1 人）5 萬金幣＋80 Lcoin。',
   },
   {
     id: 'olympiad',
@@ -135,7 +135,7 @@ export const schedule: ScheduleEvent[] = [
 
 /** 每日例行（不放進週曆格子，另外列出） */
 export const daily = [
-  { time: '06:30', title: '每日重置', desc: '出席獎勵、世界頻道次數、古代海賊墳墓入場時間' },
+  { time: '06:30', title: '每日重置', desc: '出席獎勵、每日懸賞、每日任務、古代海賊墳墓入場時間' },
 ];
 
 export const weekdays = ['週一', '週二', '週三', '週四', '週五', '週六', '週日'];
