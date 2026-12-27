@@ -127,9 +127,9 @@ export const schedule: ScheduleEvent[] = [
     title: '史詩首領：安塔瑞斯',
     short: '安塔瑞斯',
     days: [3],
-    start: '23:00',
+    start: '21:00',
     kind: 'boss',
-    desc: '96 級地龍，出沒於奇岩領地野外。打倒後於下一個週三 23:00 重生。',
+    desc: '96 級地龍，出沒於奇岩領地野外。打倒後於下一個週三 21:00 重生。',
   },
 ];
 
