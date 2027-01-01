@@ -1,6 +1,6 @@
 ---
 /**
- * 首頁「裝備之路」：無等級 → D → C → B → A → S → 王朝 → 封印中
+ * 首頁「裝備之路」：無等級 → D → C → B → A → S → 王朝 → 薄暮 → 封印中
  * 依據：冒險手冊「裝備等級與成長路線」。尚未開放的階段不寫名稱，只以封印呈現（決策 D16）。
  * 每一階是一顆菱形寶石，串在一條漸層的進度線上。
  */
@@ -12,7 +12,7 @@ import { gearTiers as tiers } from '../../data/gear';
 
 <section class="section section--alt" id="gear" aria-labelledby="hg-title">
   <div class="container">
-    <SectionHead title="裝備之路" id="hg-title" desc="從無等級一路走到王朝。本服關閉越級裝備懲罰，等級還沒到也能先穿上高一級的裝備。">
+    <SectionHead title="裝備之路" id="hg-title" desc="從無等級一路走到薄暮與首領武器。本服關閉越級裝備懲罰，等級還沒到也能先穿上高一級的裝備。">
       <a class="link" href={url('/handbook/#gear-progression')}>裝備成長路線<Icon name="arrow" /></a>
     </SectionHead>
 
@@ -47,7 +47,7 @@ import { gearTiers as tiers } from '../../data/gear';
   .gt-track {
     position: relative;
     display: grid;
-    grid-template-columns: repeat(8, minmax(0, 1fr));
+    grid-template-columns: repeat(9, minmax(0, 1fr));
     gap: 8px;
     padding-top: 6px;
   }
@@ -55,11 +55,11 @@ import { gearTiers as tiers } from '../../data/gear';
   .gt-track::before {
     content: '';
     position: absolute;
-    left: 6.25%;
-    right: 6.25%;
+    left: 5.56%;
+    right: 5.56%;
     top: 27px;
     height: 3px;
-    background: linear-gradient(90deg, #7d8592, #3a70c8 15%, #2a8f60 29%, #b77f12 43%, #c64d36 57%, #7f4fc9 71%, #9a7420 86%, var(--brand-500));
+    background: linear-gradient(90deg, #7d8592, #3a70c8 12.5%, #2a8f60 25%, #b77f12 37.5%, #c64d36 50%, #7f4fc9 62.5%, #9a7420 75%, #a4507a 88%, var(--brand-500));
     opacity: 0.55;
   }
   .gt {
@@ -158,7 +158,7 @@ import { gearTiers as tiers } from '../../data/gear';
 
   @media (max-width: 1040px) {
     .gt-track {
-      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       row-gap: 14px;
     }
     .gt-track::before {
@@ -180,7 +180,7 @@ import { gearTiers as tiers } from '../../data/gear';
       bottom: 20px;
       width: 3px;
       height: auto;
-      background: linear-gradient(180deg, #7d8592, #3a70c8 15%, #2a8f60 29%, #b77f12 43%, #c64d36 57%, #7f4fc9 71%, #9a7420 86%, var(--brand-500));
+      background: linear-gradient(180deg, #7d8592, #3a70c8 12.5%, #2a8f60 25%, #b77f12 37.5%, #c64d36 50%, #7f4fc9 62.5%, #9a7420 75%, #a4507a 88%, var(--brand-500));
     }
     .gt {
       flex-direction: row;
