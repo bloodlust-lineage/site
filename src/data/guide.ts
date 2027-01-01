@@ -98,5 +98,5 @@ export const rules: { icon: IconName; title: string; desc: string }[] = [
   { icon: 'blood', title: '紅名限制', desc: '紅名不能使用布告欄（含傳送）、NPC（商店、傳送、倉庫）、離線商店與內掛，打怪或被殺可逐步洗白。' },
   { icon: 'loot', title: '背包與倉庫', desc: '背包 150 格（矮人 200），個人倉庫 100 格（矮人 120），血盟倉庫 200 格；布告欄可用金幣擴充。' },
   { icon: 'board', title: '聊天頻道', desc: '世界頻道 40 級起，不限次數（每句間隔 5 秒）；呼喊與交易頻道 20 級起。' },
-  { icon: 'gems', title: '地上的道具', desc: '怪物掉落的 10 分鐘後消失；玩家丟棄或死亡掉落的 2 小時後消失。' },
+  { icon: 'gems', title: '地上的道具', desc: '怪物掉落的 10 分鐘後消失；玩家丟棄或死亡掉落的 30 分鐘後消失。' },
 ];
